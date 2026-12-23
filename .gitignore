@@ -1,0 +1,22 @@
+# User-uploaded / generated media (large)
+/upload/customer_profiles/
+/upload/ride_images/
+/upload/trip_*.png
+/assets/upload/
+/api/upload/
+/api/uploads/
+/api/Banner/
+/ecorider/
+/api/application/zikeRE9s
+
+# Logs, sessions, dumps, server leftovers
+error_log
+*.log
+/ci_sessions/
+*.sql
+.ftpquota
+bootTel.dat
+*.mpeg
+adminer.php
+cgi-bin/
+.well-known/
